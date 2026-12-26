@@ -13,8 +13,6 @@ sections:
 
         - [Modular Brain and HOI Analysis](https://github.com/tunahan1256/Modular-Brain-And-Hoi-Analysis)
 
-          Erasmus+ Internship Project
-
         ### Course Projects
 
         - [KNN and Gradient Descent](https://github.com/tunahan1256/KNN-and-Gradient-Descent)
