@@ -6,7 +6,7 @@
 # Website name (set in params.yaml under hugoblox.branding.name)
 title: ''
 # Website URL
-baseURL: 'https://example.com/'
+baseURL: 'https://tunahan1256.github.io/'
 
 ############################
 ## LANGUAGE
@@ -59,7 +59,6 @@ markup:
   _merge: deep
   highlight:
     lineNos: false
-security:
-  _merge: deep
-sitemap:
-  _merge: deep
+  goldmark:
+    renderer:
+      unsafe: true
