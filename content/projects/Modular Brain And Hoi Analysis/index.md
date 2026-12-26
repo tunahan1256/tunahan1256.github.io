@@ -1,16 +1,14 @@
 ---
-title: Modular Brain And Hoi Analysis
+title: 'Modular Brain and HOI Analysis'
 date: 2025-06-03
 links:
   - type: site
-    url: [https://github.com/pandas-dev/pandas](https://github.com/tunahan1256/Modular-Brain-And-Hoi-Analysis.git)
+    url: 'https://github.com/tunahan1256/Modular-Brain-And-Hoi-Analysis'
 tags:
-  - Hugo
-  - HugoBlox
-  - Markdown
+  - Computational Neuroscience
+  - Brain Networks
+  - Higher-Order Interactions
+  - Information Theory
 ---
 
 Erasmus+ Internship Project
-
-<!--more-->
-
