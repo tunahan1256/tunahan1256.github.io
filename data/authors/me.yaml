@@ -37,51 +37,21 @@ education:
     end: '2026-02-04'
 
 experience:
-  - role: Student
-    org: Özyeğin University
-    start: 18/01/2027
+  - role: Intern
+    org: Aselsan
+    start: 06/2025
+    end: 07/2025
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      - The fundamental operating principles of laser systems, including optical cavity structures, pumping mechanisms, and gain or amplification processes through stimulated emission, were examined. 
+      - A laser reference system was designed and assembled; optical components such as mirrors, posts, and forks were analyzed and aligned.  
+      - A polarized laser source was depolarized using two Risley prisms, a half wave (λ/2) plate, and a polarizing beam splitter (PBS); additionally, beam diameter and beam deviation measurements were conducted,
+      and efficiency curve analysis was performed.
+  - role: Intern
+    org: Ghent University
+    start: 03/2025
+    end: 06/2025
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
-
-skills:
-  - name: Technical Skills
-    items:
-      - label: Python
-        level: 5
-      - label: Machine Learning
-        level: 5
-      - label: Cloud Computing
-        level: 4
-  - name: Research & Communication
-    items:
-      - label: Academic Writing
-        level: 5
-      - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
-        level: 4
-
-languages:
-  - name: English
-    level: 5
-    label: Native
-  - name: Spanish
-    level: 4
-    label: Fluent
-
-awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
-    icon: hero/trophy
+      - A computational framework was implemented to investigate the modular organization of brain networks using structural and resting-state functional connectivity data.
+      Hierarchical Agglomerative Clustering and crossmodularity optimization were applied to identify 20 brain modules, with representative neural signals extracted using Principal Component Analysis (PCA). 
+      - Higher-order interactions among brain modules were investigated using information-theoretic measures, including O-information and S-information, to characterize synergistic and redundant dependencies.
+      Gaussian Copula and k-Nearest Neighbors estimators were employed and compared, alongside statistical tests for distributional assumptions.
