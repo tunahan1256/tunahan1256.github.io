@@ -3,32 +3,20 @@ slug: me
 is_owner: true
 name:
   display: Tunahan Akgül
-  given: Alex
-  family: Johnson
-postnominals:
-  - PhD
-  - MIEEE
-status:
-  icon: "☕️"
 role: Integrated PhD Student (Physics)
 bio: |
   I am a Physics Engineering graduate from Istanbul Technical University with a research interest in complex systems and their applications to biology.
   My interests lie at the intersection of statistical physics, dynamical systems, computational neuroscience, and systems biology.
   I am currently working on gene regulatory networks and interested in understanding how collective behavior emerges from interactions between individual components in biological systems.
-
-affiliations:
-  - name: 
-    url: 
-
 links:
   - icon: brands/github
     url: https://github.com/tunahan1256
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
+    url: 
   - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
+    url: 
   - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: 
 
 interests:
   - Complex Systems
