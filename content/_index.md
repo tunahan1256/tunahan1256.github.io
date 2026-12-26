@@ -17,6 +17,7 @@ sections:
         education: ''
         interests: ''
     design:
+      show_education: false
       background:
         gradient_mesh:
           enable: false
@@ -38,11 +39,9 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        My research focuses on gene regulatory networks (GRNs), aiming to understand how interactions between genes give rise to complex cellular behavior and cell fate decisions.
-
-        I employ approaches from statistical physics, dynamical systems theory, and machine learning to infer gene regulatory interactions from single-cell transcriptomic data and investigate the underlying regulatory dynamics.
-
-        I am particularly interested in the emergence of collective behavior, stability, and attractor states in biological networks.
+        - My research focuses on gene regulatory networks (GRNs), aiming to understand how interactions between genes give rise to complex cellular behavior and cell fate decisions.
+        - I employ approaches from statistical physics, dynamical systems theory, and machine learning to infer gene regulatory interactions from single-cell transcriptomic data and investigate the underlying regulatory dynamics.
+        - I am particularly interested in the emergence of collective behavior, stability, and attractor states in biological networks.
     design:
       columns: '1'
 ---
