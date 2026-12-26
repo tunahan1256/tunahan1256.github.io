@@ -5,19 +5,14 @@ date: 2022-10-24
 type: landing
 
 sections:
-  - block: resume-biography-3
+  - block: resume-biography
     content:
       username: me
       text: ''
       button:
         text: Download CV
         url: uploads/resume.pdf
-      headings:
-        about: ''
-        education: ''
-        interests: ''
     design:
-      show_education: false
       background:
         gradient_mesh:
           enable: false
@@ -28,8 +23,6 @@ sections:
           size: cover
           position: center
           parallax: false
-      name:
-        size: md
       avatar:
         size: medium
         shape: circle
