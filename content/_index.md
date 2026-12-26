@@ -19,7 +19,14 @@ sections:
     design:
       background:
         gradient_mesh:
-          enable: true
+          enable: false
+        image:
+          filename: me.png
+          filters:
+            brightness: 0.5
+          size: cover
+          position: center
+          parallax: false
       name:
         size: md
       avatar:
