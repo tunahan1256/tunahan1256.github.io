@@ -38,11 +38,10 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
+        My research focuses on gene regulatory networks (GRNs), aiming to understand how interactions between genes give rise to complex cellular behavior and cell fate decisions.
+        I employ approaches from statistical physics, dynamical systems theory, and machine learning to infer gene regulatory interactions from single-cell transcriptomic data and investigate the underlying regulatory dynamics.
+        I am particularly interested in the emergence of collective behavior, stability, and attractor states in biological networks.
 
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
-
-        Please reach out to collaborate 😃
     design:
       columns: '1'
   - block: collection
